@@ -59,7 +59,7 @@ I am an expert at this.
 
 ### ❔ Why work with me instead of others?
 
-- I take ownership of the project rather than treating development as simply completing individual tasks.
+- I take responsibility of the project rather than treating development as simply completing individual tasks.
 - I communicate clearly, investigate problems thoroughly, and look for the underlying cause instead of applying temporary fixes.
 - I’m comfortable working on both new applications and existing codebases where performance, architecture, bugs, deployment, or scalability have become challenging.
 - I can also continue supporting the application after launch with maintenance, optimization, new features, and infrastructure improvements.
