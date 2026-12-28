@@ -8,6 +8,19 @@ After a successful launch, I will take responsibility for maintaining the projec
 
 ---
 
+**Trust by numbers**
+
+`6 Project shipped`  `12,500+ People use` `5 Happy clients` `100% Success score` `4.9 Avg. rating` `4 Years experience`
+
+---
+
+Recently shipped
+
+- <a href="https://bet-fqri.com/"><img src="https://bet-fqri.com/favicon.png" alt="Bet-Fqri" width="14" height="14"/></a> [Bet-Fqri](https://bet-fqri.com/)
+- <a href="https://yellowpagescalifornia.com/"><img src="https://yellowpagescalifornia.com/websites/california/logo/favicon.svg" alt="Yellow pages calidornia" width="14" height="14"></a> [Yellow pages calidornia](https://yellowpagescalifornia.com/)
+
+---
+
 Jump to: [What You'll Receive](#-what-youll-receive) | [Effective Stack](#-effective-stack) | [Technologies](#%EF%B8%8F-technologies) | [Why me](#-why-work-with-me-instead-of-others) | [Testimonials](#-testimonials) | [How to contact me?](#-how-to-contact-me)
 
 ### 📦 What You'll Receive
