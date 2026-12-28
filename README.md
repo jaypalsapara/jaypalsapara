@@ -44,7 +44,7 @@ List of what you can expect from my service
 
 ### ✨ Effective stack
 
-Love to work with this stack and am also an expert on it
+Love to work with this stack and also an expert on it
 
 **The stack:** `Laravel (PHP)`, `React (TypeScript)`, `InertiaJS`, `Shadcn/ui`,`Motion`, `Tailwind CSS`, `MySQL`, `Redis`, `Nginx`
 
