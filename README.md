@@ -21,7 +21,7 @@ Recently shipped
 
 ---
 
-Jump to: [What You'll Receive](#-what-youll-receive) | [Effective Stack](#-effective-stack) | [Technologies](#%EF%B8%8F-technologies) | [Why me](#-why-work-with-me-instead-of-others) | [Testimonials](#-testimonials) | [How to contact me?](#-how-to-contact-me)
+Jump to: [What You'll Receive](#-what-youll-receive) | [Effective Stack](#-effective-stack) | [Technologies](#%EF%B8%8F-technologies) | [Why me](#-why-work-with-me-instead-of-others) | [Testimonials](#-testimonials) | [Contact me](#-contact-me)
 
 ### 📦 What You'll Receive
 
