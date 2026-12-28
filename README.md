@@ -67,6 +67,8 @@ I am an expert at this.
 | **Authentication**  | Google, Facebook, Apple                                    |
 | **Third-Party**     | Firebase, Maps, Agora, Algolia, Typesense                  |
 
+<br/>
+
 > [!NOTE]
 > **Advanced:** Not just CRUD, but also an expert in workflow, caching strategy, large dataset handling, background jobs, queue strategy, backups, zero downtime deployment, CI/CD pipeline, Task scheduling, Real-time updates, SEO, and Load balancing
 
@@ -90,6 +92,8 @@ I am an expert at this.
 > "He has worked really well, with open heart and gone beyond work requirement and my expectations. Best decision to hire such a talent." \
 > \
 > Endorsed by client _(from Upwork)_
+
+<br/>
 
 If you’re looking for someone who can build, improve, troubleshoot, deploy, and scale a serious web application, I’d be happy to discuss your project.
 
