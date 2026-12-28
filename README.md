@@ -96,7 +96,7 @@ I am an expert at this.
 
 If you’re looking for someone who can build, improve, troubleshoot, deploy, and scale a serious web application, I’d be happy to discuss your project.
 
-### 📧 How to contact me?
+### 📧 Contact me
 
 Let's collaborate and drive results.
 
