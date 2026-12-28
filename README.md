@@ -67,7 +67,6 @@ I am an expert at this.
 | **Authentication**  | Google, Facebook, Apple                                    |
 | **Third-Party**     | Firebase, Maps, Agora, Algolia, Typesense                  |
 
-<br/>
 
 > [!NOTE]
 > **Advanced:** Not just CRUD, but also an expert in workflow, caching strategy, large dataset handling, background jobs, queue strategy, backups, zero downtime deployment, CI/CD pipeline, Task scheduling, Real-time updates, SEO, and Load balancing
